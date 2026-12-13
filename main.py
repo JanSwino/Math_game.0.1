@@ -9,7 +9,9 @@ def main(page: ft.Page):
     """Initialize shit for app"""
     page.title = "Math Exercise"
     game_regime = ft.Text(value="*")
-    path = Path('score/hight_score.txt')
+    path = Path('hight_score.txt')
+    if not path.exists():
+        path.write_text("0")
     math = Math()
     level = ft.Text(value= 1)
     score_point = ft.Text(value=0)
