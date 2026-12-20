@@ -94,6 +94,8 @@ To start a build:
 1.2. Select **Build Android APK**.
 1.3. Click **Run workflow**.
 1.4. After the build finishes, download the generated artifact from the workflow run. 
+2. Also can just dowload the zip 
+https://github.com/JanSwino/Math_game.0.1/releases/tag/v0.1.0
 
 ## Score System
 
